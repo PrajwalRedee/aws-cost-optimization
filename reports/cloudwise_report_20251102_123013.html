@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudWise Cost Intelligence Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .header .subtitle {
+            color: #666;
+            font-size: 1.1rem;
+        }
+        .executive-summary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .metric-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        .metric-card h3 {
+            color: #667eea;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .metric-card .value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #333;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-title {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        .finding {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .finding.critical { border-left: 5px solid #dc3545; }
+        .finding.warning { border-left: 5px solid #ffc107; }
+        .finding.info { border-left: 5px solid #17a2b8; }
+        .finding-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .finding-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .finding-badge {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: white;
+        }
+        .badge-critical { background: #dc3545; }
+        .badge-high { background: #ff6b6b; }
+        .badge-medium { background: #ffc107; }
+        .badge-low { background: #17a2b8; }
+        .badge-ok { background: #28a745; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        th {
+            background: #f8f9fa;
+            font-weight: bold;
+            color: #667eea;
+        }
+        tr:hover { background: #f8f9fa; }
+        .recommendation {
+            background: #e7f3ff;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 4px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+        }
+        .savings-highlight {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #28a745;
+            text-align: center;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CloudWise</h1>
+            <p class="subtitle">AWS Cost Intelligence & Optimization Report</p>
+            <p style="color: #999; margin-top: 10px;">
+                Generated on November 02, 2025 at 12:30 PM | Region: ap-south-1 | Account: 058264262031
+            </p>
+        </div>
+
+        <div class="executive-summary">
+            <h2 style="margin-bottom: 20px;">Executive Summary</h2>
+            <div style="font-size: 1.1rem;">
+                <p style="margin-bottom: 15px;">
+                    CloudWise identified <strong>7</strong> optimization opportunities 
+                    with potential monthly savings of <strong>$32.85</strong>.
+                </p>
+                <p style="margin-bottom: 15px;">
+                    Current monthly spend: <strong>$2.56</strong> 
+                    | Savings opportunity: <strong>1281.62%</strong>
+                </p>
+                <p>
+                    Security audit found <strong>8</strong> compliance issues 
+                    requiring immediate attention.
+                </p>
+            </div>
+        </div>
+
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3>Monthly AWS Spend</h3>
+                <div class="value">$2.56</div>
+            </div>
+            <div class="metric-card">
+                <h3>Potential Savings</h3>
+                <div class="value" style="color: #28a745;">$32.85</div>
+            </div>
+            <div class="metric-card">
+                <h3>Savings Percentage</h3>
+                <div class="value" style="color: #2196F3;">1281.62%</div>
+            </div>
+            <div class="metric-card">
+                <h3>Security Issues</h3>
+                <div class="value" style="color: #dc3545;">8</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Cost Optimization Opportunities</h2>
+            
+            <div class="finding warning">
+                <div class="finding-header">
+                    <div class="finding-title">Idle EC2 Instances</div>
+                    <div class="finding-badge badge-high">2 Found</div>
+                </div>
+                <p>Detected 2 EC2 instances with CPU usage below 5% over the past 7 days.</p>
+                <div class="savings-highlight">$23.65/month</div>
+                <div class="recommendation">
+                    <strong>Recommendation:</strong> Stop or terminate these instances. Consider using Auto Scaling or AWS Instance Scheduler.
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Security Compliance Findings</h2>
+            
+            <div class="finding critical">
+                <div class="finding-header">
+                    <div class="finding-title">Public S3 Buckets</div>
+                    <div class="finding-badge badge-critical">CRITICAL</div>
+                </div>
+                <p><strong>1 S3 buckets are publicly accessible.</strong></p>
+                <div class="recommendation">
+                    <strong>Recommendation:</strong> Enable S3 Block Public Access on all buckets.
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="footer">
+            <p><strong>CloudWise v1.0</strong> | AWS Cost Intelligence Platform</p>
+            <p style="margin-top: 10px;">Generated on November 02, 2025 at 12:30 PM</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">For questions or support, contact your DevOps team</p>
+        </div>
+    </div>
+</body>
+</html>

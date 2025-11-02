@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudWise AWS Cost & Security Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f3f6fc;
+            margin: 0;
+            padding: 40px;
+            color: #333;
+        }
+        .container {
+            background: #fff;
+            border-radius: 10px;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            padding: 40px;
+        }
+        h1, h2, h3 {
+            color: #334;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            font-size: 2.6em;
+            color: #4b6cb7;
+            margin-bottom: 10px;
+        }
+        .header p {
+            color: #777;
+        }
+        .summary {
+            background: linear-gradient(120deg, #4b6cb7, #182848);
+            color: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+        .metrics {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 15px;
+        }
+        .metric {
+            background: #fff;
+            color: #333;
+            flex: 1;
+            padding: 20px;
+            border-left: 6px solid #4b6cb7;
+            border-radius: 8px;
+            min-width: 200px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .metric h3 {
+            color: #4b6cb7;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .metric .value {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        .section {
+            margin-top: 50px;
+        }
+        .section h2 {
+            border-bottom: 3px solid #4b6cb7;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+        .finding {
+            background: #fdfdfd;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .finding-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .finding-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        .badge {
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-weight: bold;
+            color: white;
+            font-size: 0.85rem;
+        }
+        .badge-critical { background: #e74c3c; }
+        .badge-high { background: #ff6b6b; }
+        .badge-medium { background: #f39c12; }
+        .badge-low { background: #17a2b8; }
+        .badge-ok { background: #2ecc71; }
+        .savings {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #2ecc71;
+            text-align: center;
+            margin: 10px 0;
+        }
+        .recommendation {
+            background: #eef7ff;
+            border-left: 4px solid #2196F3;
+            padding: 10px;
+            border-radius: 4px;
+            margin-top: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        th {
+            background: #f3f6fc;
+            color: #4b6cb7;
+        }
+        tr:hover { background: #fafafa; }
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>CloudWise</h1>
+        <p>AWS Cost Intelligence & Security Optimization Report</p>
+        <p style="font-size:0.9rem;">Generated on November 02, 2025 at 10:43 PM | Region: ap-south-1 | Account: 058264262031</p>
+    </div>
+
+    <div class="summary">
+        <h2>Executive Summary</h2>
+        <p>CloudWise identified <b>7</b> cost optimization opportunities with potential monthly savings of <b>$32.85</b>.</p>
+        <p>Current monthly spend: <b>$2.56</b> | Savings opportunity: <b>1281.62%</b></p>
+        <p>Security audit discovered <b>8</b> compliance risks requiring attention.</p>
+    </div>
+
+    <div class="metrics">
+        <div class="metric"><h3>Monthly Spend</h3><div class="value">$2.56</div></div>
+        <div class="metric"><h3>Potential Savings</h3><div class="value">$32.85</div></div>
+        <div class="metric"><h3>Savings %</h3><div class="value">1281.62%</div></div>
+        <div class="metric"><h3>Security Issues</h3><div class="value" style="color:#e74c3c">8</div></div>
+    </div>
+
+    <div class="section">
+        <h2>Cost Optimization Findings</h2>
+
+        
+        <div class="finding">
+            <div class="finding-header">
+                <div class="finding-title">Idle EC2 Instances</div>
+                <div class="badge badge-high">2 Found</div>
+            </div>
+            <p>Instances with CPU utilization below 5% over the last 7 days.</p>
+            <div class="savings">/month</div>
+            <div class="recommendation"><b>Recommendation:</b> Stop or downsize instances using AWS Instance Scheduler.</div>
+        </div>
+        
+
+        
+
+        
+        <div class="finding">
+            <div class="finding-header">
+                <div class="finding-title">Old Snapshots</div>
+                <div class="badge badge-low">1 Found</div>
+            </div>
+            <div class="savings">/month</div>
+            <div class="recommendation"><b>Recommendation:</b> Review snapshots older than 90 days and clean up unused ones.</div>
+        </div>
+        
+
+        
+        <div class="finding">
+            <div class="finding-header">
+                <div class="finding-title">Unused Elastic IPs</div>
+                <div class="badge badge-medium">2 Found</div>
+            </div>
+            <div class="savings">/month</div>
+            <div class="recommendation"><b>Recommendation:</b> Release unassociated Elastic IPs to avoid hourly cost.</div>
+        </div>
+        
+
+        
+    </div>
+
+    <div class="section">
+        <h2>Security Compliance Findings</h2>
+
+        
+        <div class="finding">
+            <div class="finding-header">
+                <div class="finding-title">Public S3 Buckets</div>
+                <div class="badge badge-critical">1 Critical</div>
+            </div>
+            <div class="recommendation"><b>Recommendation:</b> Enable S3 Block Public Access.</div>
+        </div>
+        
+
+        
+
+        
+
+        
+    </div>
+
+    <div class="footer">
+        <p><b>CloudWise v2.0</b> — AWS Cost Intelligence & Optimization Platform</p>
+        <p>Generated on November 02, 2025 at 10:43 PM</p>
+    </div>
+</div>
+</body>
+</html>
