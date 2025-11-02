@@ -9,7 +9,7 @@
 
 ## 🚀 Project Overview
 
-CloudWise is an end-to-end AWS Cost Intelligence Platform that:
+CloudOptimization is an end-to-end AWS Cost Intelligence Platform that:
 - 🔍 **Analyzes** multi-service cost data across EC2, S3, RDS, EBS
 - 📊 **Visualizes** cost trends with interactive Streamlit dashboard
 - 🔒 **Audits** security misconfigurations (public S3, unencrypted volumes)
