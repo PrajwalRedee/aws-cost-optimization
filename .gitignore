@@ -27,15 +27,10 @@ aws_credentials.json
 # ------------------------
 # Terraform
 # ------------------------
+.terraform/
 *.tfstate
 *.tfstate.*
 terraform.tfstate.backup
-.terraform/
-.terraform.lock.hcl
-terraform.tfvars
-crash.log
-override.tf
-override.tf.json
 
 # ------------------------
 # Reports, Logs & Generated Files
