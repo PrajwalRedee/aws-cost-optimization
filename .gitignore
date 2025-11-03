@@ -1,2 +1,87 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+*.log
+
+# ------------------------
+# Environment & Credentials
+# ------------------------
 .env
-.env
+.env.*
+!/.env.example
+aws_credentials.json
+*.pem
+*.ppk
+*.key
+*.csr
+
+# ------------------------
+# Terraform
+# ------------------------
+*.tfstate
+*.tfstate.*
+terraform.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+crash.log
+override.tf
+override.tf.json
+
+# ------------------------
+# Reports, Logs & Generated Files
+# ------------------------
+reports/
+*.html
+*.pdf
+*.csv
+*.xlsx
+*.tmp
+*.bak
+cloudwise.log
+cloudoptimization.log
+
+# ------------------------
+# Streamlit / Dashboard Cache
+# ------------------------
+.streamlit/
+__pycache__/
+.cache/
+logs/
+tmp/
+
+# ------------------------
+# Tests / Coverage
+# ------------------------
+.pytest_cache/
+htmlcov/
+.coverage
+nosetests.xml
+coverage.xml
+
+# ------------------------
+# IDE / OS Files
+# ------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------------------------
+# Build / Packaging
+# ------------------------
+*.zip
+*.tar
+*.tar.gz
+dist/
+build/
